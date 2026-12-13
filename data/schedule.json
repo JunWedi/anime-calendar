@@ -1,0 +1,485 @@
+{
+  "generatedAt": "2026-12-14T01:35:00+09:00",
+  "season": "2026秋",
+  "range": {
+    "from": "2026-12-13",
+    "to": "2026-12-27"
+  },
+  "slots": [
+    {
+      "tid": 8117,
+      "title": "アニメのトリこ",
+      "day": 0,
+      "time": "22:28",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 3
+    },
+    {
+      "tid": 8015,
+      "title": "転生ゴブリンだけど質問ある？",
+      "day": 0,
+      "time": "22:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 8033,
+      "title": "ケロロ軍曹☆",
+      "day": 1,
+      "time": "21:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 7997,
+      "title": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
+      "day": 1,
+      "time": "22:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 8005,
+      "title": "生徒会にも穴はある！",
+      "day": 1,
+      "time": "22:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 10
+    },
+    {
+      "tid": 8039,
+      "title": "超巡！超条先輩",
+      "day": 1,
+      "time": "24:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 8017,
+      "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+      "day": 1,
+      "time": "24:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 8022,
+      "title": "千歳くんはラムネ瓶のなか(第2クール)",
+      "day": 1,
+      "time": "25:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 23
+    },
+    {
+      "tid": 8037,
+      "title": "冰剣の魔術師が世界を統べるⅡ",
+      "day": 1,
+      "time": "26:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 10
+    },
+    {
+      "tid": 7939,
+      "title": "天は赤い河のほとり",
+      "day": 1,
+      "time": "26:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 24
+    },
+    {
+      "tid": 8051,
+      "title": "幻想水滸伝",
+      "day": 1,
+      "time": "27:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 8034,
+      "title": "DARK MACHINE THE ANIMATION",
+      "day": 2,
+      "time": "21:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 10
+    },
+    {
+      "tid": 8003,
+      "title": "世界最強の魔女、始めました",
+      "day": 2,
+      "time": "22:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 8058,
+      "title": "蒼き伝承 ウェルシュ＆シェダー",
+      "day": 2,
+      "time": "22:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 8078,
+      "title": "紫禁・御猫房～紫禁城猫警備室～",
+      "day": 2,
+      "time": "23:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 14
+    },
+    {
+      "tid": 7981,
+      "title": "転生したら剣でしたⅡ",
+      "day": 2,
+      "time": "24:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 12
+    },
+    {
+      "tid": 8081,
+      "title": "ドラゴンボール超 ビルス",
+      "day": 2,
+      "time": "25:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 10
+    },
+    {
+      "tid": 7724,
+      "title": "mofusand",
+      "day": 2,
+      "time": "25:59",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 50
+    },
+    {
+      "tid": 8057,
+      "title": "彼女の友達",
+      "day": 2,
+      "time": "26:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 8056,
+      "title": "ダークサモナーとデキている",
+      "day": 2,
+      "time": "27:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 8029,
+      "title": "アオアシ Season2",
+      "day": 3,
+      "time": "21:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 7998,
+      "title": "FX戦士くるみちゃん",
+      "day": 3,
+      "time": "22:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 12
+    },
+    {
+      "tid": 7878,
+      "title": "追放された転生重騎士はゲーム知識で無双する",
+      "day": 3,
+      "time": "25:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 25
+    },
+    {
+      "tid": 7738,
+      "title": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
+      "day": 3,
+      "time": "27:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 7076,
+      "title": "SHIBUYA ANIME BASE",
+      "day": 4,
+      "time": "21:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 110
+    },
+    {
+      "tid": 8025,
+      "title": "薬屋のひとりごと(第3期)",
+      "day": 4,
+      "time": "24:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 60
+    },
+    {
+      "tid": 8000,
+      "title": "とある暗部の少女共棲",
+      "day": 4,
+      "time": "24:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 10
+    },
+    {
+      "tid": 8052,
+      "title": "桃源暗鬼～日光・華厳の滝編～",
+      "day": 4,
+      "time": "24:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 12
+    },
+    {
+      "tid": 8040,
+      "title": "ホタルの嫁入り",
+      "day": 4,
+      "time": "25:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 8032,
+      "title": "彼方から",
+      "day": 4,
+      "time": "26:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 351,
+      "title": "*アニメ・マンガ関連特番*",
+      "day": 5,
+      "time": "11:40",
+      "services": [
+        "abema"
+      ],
+      "isNew": false
+    },
+    {
+      "tid": 8076,
+      "title": "朱色の仮面",
+      "day": 5,
+      "time": "21:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 6957,
+      "title": "ちいかわ",
+      "day": 5,
+      "time": "21:57",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 193
+    },
+    {
+      "tid": 8014,
+      "title": "転生した大聖女は、聖女であることをひた隠す",
+      "day": 5,
+      "time": "22:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 13
+    },
+    {
+      "tid": 518,
+      "title": "名探偵コナン",
+      "day": 5,
+      "time": "22:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 1222
+    },
+    {
+      "tid": 8006,
+      "title": "マジカル★エクスプローラー",
+      "day": 5,
+      "time": "24:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 13
+    },
+    {
+      "tid": 7999,
+      "title": "貸した魔力は【リボ払い】で強制徴収",
+      "day": 5,
+      "time": "26:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 12
+    },
+    {
+      "tid": 8062,
+      "title": "傷だらけ聖女より報復をこめて Season2",
+      "day": 5,
+      "time": "27:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 12
+    },
+    {
+      "tid": 8007,
+      "title": "アオのハコ Season2",
+      "day": 6,
+      "time": "21:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 35
+    },
+    {
+      "tid": 8035,
+      "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+      "day": 6,
+      "time": "21:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 11
+    },
+    {
+      "tid": 8041,
+      "title": "帰還者の魔法は特別です(第二期)",
+      "day": 6,
+      "time": "22:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 22
+    },
+    {
+      "tid": 8002,
+      "title": "魔法の姉妹ルルットリリィ(第2クール)",
+      "day": 6,
+      "time": "23:00",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 23
+    },
+    {
+      "tid": 8016,
+      "title": "ホテル・インヒューマンズ(第2期)",
+      "day": 6,
+      "time": "24:30",
+      "services": [
+        "abema"
+      ],
+      "isNew": false,
+      "count": 24
+    }
+  ],
+  "sources": [
+    "https://cal.syoboi.jp/"
+  ]
+}
