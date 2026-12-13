@@ -1,0 +1,6 @@
+{
+  "_comment": "アニメイトタイムズの『最速放送＆放送日順一覧』記事のURL。クールごとに記事IDが変わるので、新クールの記事が出たら追加する（前クールの分は2クール作品のため残してよい）",
+  "animatetimes": [
+    "https://www.animatetimes.com/news/details.php?id=1795754339"
+  ]
+}

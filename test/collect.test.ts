@@ -1,50 +1,105 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { to30h, parseSyoboiTime, seasonLabel } from "../src/time.ts";
-import { buildSlots } from "../src/collect.ts";
-import { serviceOf } from "../src/services.ts";
-import type { Prog } from "../src/syoboi.ts";
-import type { ServiceKey } from "../src/types.ts";
+import { normalize30h, weekly30h, seasonLabel } from "../src/time.ts";
+import { mergeSlots, titleKey } from "../src/collect.ts";
+import { parseAnimatetimes } from "../src/sources/animatetimes.ts";
+import type { Slot } from "../src/types.ts";
 
-test("5時前は前日の24時台以降として扱う", () => {
+test("30時制への正規化", () => {
   // 2027-01-07(木) 1:30 → 水曜 25:30
-  assert.deepEqual(to30h(parseSyoboiTime("2027-01-07 01:30:00")), { day: 2, time: "25:30", date: "2027-01-06" });
-  // 月初またぎ：2027-02-01(月) 0:00 → 日曜 24:00
-  assert.deepEqual(to30h(parseSyoboiTime("2027-02-01 00:00:00")), { day: 6, time: "24:00", date: "2027-01-31" });
-  // 5:00 ちょうどは当日
-  assert.equal(to30h(parseSyoboiTime("2027-01-07 05:00:00")).day, 3);
+  assert.deepEqual(normalize30h({ y: 2027, mo: 1, d: 7 }, 1, 30), { date: { y: 2027, mo: 1, d: 6 }, day: 2, time: "25:30" });
+  // すでに30時制（1/11 26:00）はそのまま
+  assert.equal(normalize30h({ y: 2027, mo: 1, d: 11 }, 26, 0).time, "26:00");
+  // 月初またぎ：2/1(月) 0:00 → 1/31(日) 24:00
+  assert.deepEqual(normalize30h({ y: 2027, mo: 2, d: 1 }, 0, 0).date, { y: 2027, mo: 1, d: 31 });
 });
 
-test("チャンネル名から配信サービスを判定", () => {
-  assert.equal(serviceOf("dアニメストア"), "danime");
-  assert.equal(serviceOf("Abemaアニメ"), "abema");
-  assert.equal(serviceOf("U-NEXT"), "unext");
-  assert.equal(serviceOf("TOKYO MX"), undefined);
+test("曜日＋時刻だけの枠（dアニメの workWeek/workTime）", () => {
+  assert.deepEqual(weekly30h(5, 0, 0), { day: 4, time: "24:00" });   // 土 0:00 → 金 24:00
+  assert.deepEqual(weekly30h(0, 0, 30), { day: 6, time: "24:30" });  // 月 0:30 → 日 24:30
+  assert.deepEqual(weekly30h(1, 21, 55), { day: 1, time: "21:55" });
 });
 
 test("季節表記", () => {
-  assert.equal(seasonLabel({ y: 2026, mo: 12, d: 14, h: 1, mi: 0 }), "2026秋");
-  assert.equal(seasonLabel({ y: 2026, mo: 12, d: 20, h: 1, mi: 0 }), "2027冬");
+  assert.equal(seasonLabel({ y: 2026, mo: 12, d: 14 }), "2026秋");
+  assert.equal(seasonLabel({ y: 2026, mo: 12, d: 20 }), "2027冬");
 });
 
-test("枠の組み立て：同時刻はまとめ、再放送・削除は除外、各サービスは最初の回", () => {
-  const p = (o: Partial<Prog>): Prog => ({ pid: 0, tid: 1, chId: 1, stTime: "", flag: 0, deleted: false, ...o });
-  const ch = new Map<number, ServiceKey>([[1, "danime"], [2, "abema"], [3, "unext"]]);
-  const titles = new Map([[1, "作品A"], [2, "作品B"]]);
-  const slots = buildSlots([
-    p({ tid: 1, chId: 1, stTime: "2027-01-06 22:30:00", flag: 2, count: 1 }),
-    p({ tid: 1, chId: 2, stTime: "2027-01-06 22:30:00", flag: 2, count: 1 }),
-    p({ tid: 1, chId: 1, stTime: "2027-01-13 22:30:00", count: 2 }), // 翌週分は無視
-    p({ tid: 1, chId: 3, stTime: "2027-01-07 00:00:00", count: 1 }), // U-NEXTは別時刻 → 別枠
-    p({ tid: 2, chId: 1, stTime: "2027-01-08 23:00:00", flag: 8 }), // 再放送
-    p({ tid: 2, chId: 2, stTime: "2027-01-08 23:00:00", deleted: true }),
-  ], ch, titles);
+test("作品名の表記ゆれ", () => {
+  assert.equal(titleKey("メラ×デス　死神と僕の異常な恋"), titleKey("メラ×デス 死神と僕の異常な恋"));
+  assert.equal(titleKey("ＢａｎＧ Ｄｒｅａｍ！"), titleKey("BanG Dream!"));
+});
 
-  assert.equal(slots.length, 2);
-  assert.deepEqual(slots[0], {
-    tid: 1, title: "作品A", day: 2, time: "22:30", services: ["danime", "abema"],
-    isNew: true, startDate: "2027-01-06", count: 1,
-  });
-  assert.equal(slots[1].time, "24:00");
-  assert.deepEqual(slots[1].services, ["unext"]);
+// アニメイトタイムズ記事をテキスト化した行（実際の構造を模したもの）
+const LINES = [
+  "2026年12月23日（水）",
+  "ツイステッドワンダーランド",
+  "【最速放送】",
+  "17:00～　Disney+",
+  "関連記事",
+  "2026年12月27日（日）",
+  "スピリットサークル",
+  "【最速放送】",
+  "18:00～　TOKYO MXほか",
+  "【配信サービス】",
+  "Netflix、Prime Video",
+  "※第1話～第7話一挙放送",
+  "関連記事",
+  "2027年01月06日（水）",
+  "異世界転生騒動記",
+  "【最速放送】",
+  "22:00～　TOKYO MX",
+  "【配信サービス】",
+  "dアニメストア、ABEMA、U-NEXT",
+  "※2027年1月6日（水）22:30～dアニメストア、ABEMA、U-NEXTにて地上波1週間先行・見放題独占配信",
+  "関連記事",
+  "2027年01月08日（金）",
+  "ヒストリエ",
+  "【最速放送】",
+  "25:23～　MBS/TBS",
+  "【配信サービス】",
+  "Prime Video",
+  "関連記事",
+];
+
+test("アニメイトタイムズの解析：対象3サービスだけ拾う", () => {
+  const slots = parseAnimatetimes(LINES, "src");
+  assert.equal(slots.length, 3); // 異世界転生騒動記は対象外（dアニメは公式から取る）
+
+  // 最速放送が配信サービス自身 → 正確な時刻・最速
+  assert.deepEqual(slots[0], { title: "ツイステッドワンダーランド", day: 2, time: "17:00", services: ["disney"], approx: false, kind: "最速", startDate: "2026-12-23", source: "src" });
+  // TV放送が最速 → 放送時刻で代用（approx）
+  assert.deepEqual(slots[1].services, ["netflix", "prime"]);
+  assert.equal(slots[1].approx, true);
+  assert.equal(slots[1].day, 6);
+  // 25:23 は金曜の欄
+  assert.equal(slots[2].day, 4);
+  assert.equal(slots[2].time, "25:23");
+});
+
+test("注記の先行配信日時を優先", () => {
+  const slots = parseAnimatetimes([
+    "2027年01月06日（水）", "魔術を極めて旅に出た転生エルフ", "【最速放送】", "24:00～　TOKYO MX",
+    "【配信サービス】", "Netflix、Prime Video",
+    "※2026年12月30日（水）24:00～Netflixにて地上波1週間先行配信", "関連記事",
+  ], "src");
+  const nf = slots.find((s) => s.services.includes("netflix"))!;
+  assert.equal(nf.startDate, "2026-12-30");
+  assert.equal(nf.kind, "先行");
+  assert.equal(nf.approx, false);
+  const pv = slots.find((s) => s.services.includes("prime"))!;
+  assert.equal(pv.startDate, "2027-01-06");
+  assert.equal(pv.approx, true);
+});
+
+test("枠のマージ：同作品・同時刻はサービスをまとめ、正確な時刻を優先", () => {
+  const a: Slot = { title: "作品A", day: 2, time: "22:30", services: ["danime"], source: "x" };
+  const b: Slot = { title: "作品Ａ", day: 2, time: "22:30", services: ["netflix"], approx: true, kind: "先行", source: "y" };
+  const c: Slot = { title: "作品B", day: 0, time: "21:00", services: ["prime"], source: "y" };
+  const m = mergeSlots([a, b, c]);
+  assert.equal(m.length, 2);
+  assert.equal(m[0].title, "作品B");
+  assert.deepEqual(m[1].services, ["danime", "netflix"]);
+  assert.equal(m[1].approx, false);
+  assert.equal(m[1].kind, "先行");
 });

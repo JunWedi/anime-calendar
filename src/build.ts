@@ -24,22 +24,29 @@ async function main() {
   const path = sample ? "data/sample.json" : "data/schedule.json";
   const sch: Schedule = JSON.parse(await readFile(path, "utf8"));
 
+  // 今日（JST、5時前は前日）。新番組表示の判定に使う
+  const jst = new Date(Date.now() + 9 * 3600e3 - 5 * 3600e3);
+  const today = jst.toISOString().slice(0, 10);
+  const weekAgo = new Date(jst.getTime() - 6 * 86400e3).toISOString().slice(0, 10);
+
   // テンプレートが使う短いキーに変換
-  const data = sch.slots.map((s) => ({
-    d: s.day,
-    t: s.time,
-    ttl: s.title,
-    svc: s.services,
-    k: s.kind,
-    s: s.isNew ? md(s.startDate) : undefined,
-    e: s.count ? `第${s.count}話` : undefined,
-    n: s.isNew ? 1 : undefined,
+  // s=開始日（まだ始まっていない作品だけ表示）、n=新番組（初回が直近1週間以内か未来）、a=時刻が放送基準
+  const data = sch.slots.map((x) => ({
+    d: x.day,
+    t: x.time,
+    ttl: x.title,
+    svc: x.services,
+    k: x.kind,
+    s: x.startDate && x.startDate > today ? md(x.startDate) : undefined,
+    n: x.startDate && x.startDate >= weekAgo ? 1 : undefined,
+    a: x.approx ? 1 : undefined,
   }));
   const g = sch.generatedAt.match(/^\d{4}-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
   const meta = {
     season: sch.season,
     updated: g ? `${Number(g[1])}/${Number(g[2])} ${Number(g[3])}:${g[4]}` : "",
     sample,
+    errors: sch.errors ?? [],
   };
 
   const tpl = await readFile("template/index.html", "utf8");

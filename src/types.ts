@@ -1,25 +1,25 @@
 // 配信サービスのキー（テンプレート側の SVC 定義と一致させる）
-export type ServiceKey =
-  | "danime" | "abema" | "unext" | "dmm" | "nico"
-  | "netflix" | "prime" | "hulu" | "disney" | "bandai" | "lemino" | "fod";
+export type ServiceKey = "danime" | "netflix" | "prime" | "disney";
+export const SERVICES: ServiceKey[] = ["danime", "netflix", "prime", "disney"];
+
+export type Kind = "最速" | "先行" | "独占" | "無料";
 
 // ページに出す1枠 = 1作品 × 30時制の曜日・時刻（同時刻のサービスはまとめる）
 export type Slot = {
-  tid: number;            // しょぼいカレンダーの作品ID
   title: string;
   day: number;            // 0=月 … 6=日（30時制での曜日）
   time: string;           // "25:30" のような30時制
   services: ServiceKey[];
-  kind?: "最速" | "先行" | "独占" | "無料";
-  isNew: boolean;         // 取得範囲内に新番組フラグ付きの回がある
-  startDate?: string;     // 新番組の初回日（YYYY-MM-DD、30時制の日付）
-  count?: number;         // 直近の話数
+  kind?: Kind;
+  approx?: boolean;       // 時刻が配信ではなくTV最速放送の時刻（配信時刻が不明）
+  startDate?: string;     // 初回日（YYYY-MM-DD、30時制の日付）
+  source: string;         // 出典URL
 };
 
 export type Schedule = {
   generatedAt: string;    // ISO 8601（JST）
   season: string;         // 例: "2027冬"
-  range: { from: string; to: string };
   slots: Slot[];
   sources: string[];
+  errors: string[];       // 取得に失敗したソース（ページ下部に表示）
 };
