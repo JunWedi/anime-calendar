@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アニメ配信カレンダー</title>
+<meta name="claude:search" content="今期アニメの配信予定を、月曜から日曜までの曜日ごとに時刻順で並べた週間カレンダー。配信サービスで絞り込んだり、新番組だけを表示したりできる。深い緑のヘッダーに、曜日タブと作品カードが並ぶ番組表のような見た目。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1412);--ink:light-dark(#14201d,#e8efe9);--sub:light-dark(#5b6b66,#9fb0aa);--line:light-dark(#e2e8e5,#22302c);--card:light-dark(#f5f8f6,#131e1b);--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--g);color:#fff;padding:22px 0 0}
+h1{font:700 clamp(30px,5vw,46px)/1.05 "Inter Tight","Noto Sans JP",sans-serif;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0 16px;color:var(--lime);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:16px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #ffffff55;background:transparent;color:#fff;font-size:14px}
+.chip[aria-pressed=true]{background:var(--lime);color:var(--g);border-color:var(--lime);font-weight:700}
+.chip i{width:10px;height:10px;border-radius:50%;flex:none}
+.days{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.day{flex:1 0 auto;min-width:56px;min-height:48px;border:0;border-radius:10px 10px 0 0;background:#ffffff14;color:#fff;font-weight:700;font-size:15px}
+.day small{display:block;font-weight:400;font-size:12px;opacity:.8}
+.day[aria-selected=true]{background:var(--bg);color:var(--ink)}
+.day.today small{color:var(--coral);opacity:1;font-weight:700}
+@media(min-width:1000px){.days{display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <h1>アニメ配信カレンダー</h1>
+    <div class="meta"><span id="season"></span><span id="updated"></span><span id="sample"></span></div>
+    <div class="chips" id="chips" aria-label="配信サービスで絞り込み"></div>
+    <div class="days" id="days" role="tablist" aria-label="曜日"></div>
+  </div>
+</header>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.tog{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:14px}
+.tog[aria-pressed=true]{border-color:var(--coral);color:var(--coral);font-weight:700}
+.note{font-size:13px;color:var(--sub)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding:12px 0 40px}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}.col[hidden]{display:block!important}}
+.col h2{display:none;margin:0 0 8px;padding:8px 10px;border-radius:8px;background:var(--card);font-size:15px}
+.col.today h2{background:var(--g);color:#fff}
+@media(min-width:1000px){.col h2{display:block}}
+.item{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;padding:12px 4px;border-bottom:1px solid var(--line)}
+@media(min-width:1000px){.item{grid-template-columns:minmax(0,1fr);gap:2px;padding:10px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:var(--card)}}
+.time{font:700 20px/1.1 "Inter Tight",sans-serif}
+.time small{display:block;font:400 12px/1.4 "Noto Sans JP",sans-serif;color:var(--sub)}
+@media(min-width:1000px){.time{font-size:16px}.time small{display:inline;margin-left:4px}}
+.ttl{font-weight:700;font-size:15px;line-height:1.4}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.svc,.kind{font-size:12px;line-height:1;padding:5px 7px;border-radius:5px;color:#fff;white-space:nowrap}
+.kind{background:transparent;border:1px solid currentColor}
+.k-最速{color:var(--coral)}.k-独占{color:#c084fc}.k-先行{color:#f59e0b}.k-無料{color:#22c55e}
+.new{color:var(--coral);font-size:12px;font-weight:700}
+.ep{font-size:12px;color:var(--sub)}
+.empty{padding:24px 4px;color:var(--sub);font-size:14px}
+</style>
+<main class="wrap">
+  <div class="bar">
+    <button class="tog" id="onlyNew" aria-pressed="false">新番組だけ</button>
+    <span class="note">深夜帯は30時制。24:00〜29:59は前日の欄に入り、下に実際の曜日と時刻を添えています。</span>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<script>
+{
+// 配信サービス定義（短縮名・色）
+const SVC={
+  danime:{n:"dアニメ",c:"#e95a24"},abema:{n:"ABEMA",c:"#2a9d3a"},unext:{n:"U-NEXT",c:"#1f2937"},
+  dmm:{n:"DMM TV",c:"#3b5bdb"},nico:{n:"ニコニコ",c:"#5f5f5f"},netflix:{n:"Netflix",c:"#d81f26"},
+  prime:{n:"Prime",c:"#0ea5e9"},hulu:{n:"Hulu",c:"#0f766e"},disney:{n:"Disney+",c:"#1e3a8a"},
+  bandai:{n:"バンダイch",c:"#b45309"},lemino:{n:"Lemino",c:"#7c3aed"},fod:{n:"FOD",c:"#be123c"}
+};
+const DAYS=["月","火","水","木","金","土","日"];
+
+// ビルド時に data/schedule.json から差し込む
+// d=曜日(0=月)、t=30時制の時刻、k=区分、s=開始日、e=話数、n=新番組
+const DATA=/*__DATA__*/[];
+const META=/*__META__*/{};
+
+// 時刻を分に変換（並べ替え用）
+const min=t=>{const[h,m]=t.split(":").map(Number);return h*60+m};
+// 24時以降なら「実際の曜日・時刻」を返す
+const real=(d,t)=>{const[h,m]=t.split(":").map(Number);return h<24?"":`${DAYS[(d+1)%7]} ${h-24}:${String(m).padStart(2,"0")}`};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+// 今日の曜日（深夜5時までは前日扱い）
+const now=new Date();
+const today=(new Date(now.getTime()-5*3600e3).getDay()+6)%7;
+
+// 状態（絞り込みは端末に保存）
+let st={svc:[],onlyNew:false,day:today};
+try{Object.assign(st,JSON.parse(localStorage.getItem("anicalv1")||"{}"));st.day=today}catch(e){}
+const save=()=>{try{localStorage.setItem("anicalv1",JSON.stringify({svc:st.svc,onlyNew:st.onlyNew}))}catch(e){}};
+
+const chips=document.getElementById("chips"),days=document.getElementById("days"),grid=document.getElementById("grid"),onlyNew=document.getElementById("onlyNew");
+document.getElementById("season").textContent=META.season?`${META.season}クール`:"";
+document.getElementById("updated").textContent=META.updated?`更新 ${META.updated}`:"";
+document.getElementById("sample").textContent=META.sample?"サンプルデータで表示中":`出典：しょぼいカレンダー`;
+
+function render(){
+  chips.innerHTML=Object.entries(SVC).map(([k,v])=>`<button class="chip" data-s="${k}" aria-pressed="${st.svc.includes(k)}"><i style="background:${v.c}"></i>${v.n}</button>`).join("");
+  days.innerHTML=DAYS.map((d,i)=>`<button class="day${i===today?" today":""}" role="tab" data-d="${i}" aria-selected="${i===st.day}">${d}<small>${i===today?"今日":"&nbsp;"}</small></button>`).join("");
+  onlyNew.setAttribute("aria-pressed",st.onlyNew);
+  const list=DATA.filter(x=>(!st.svc.length||x.svc.some(s=>st.svc.includes(s)))&&(!st.onlyNew||x.n));
+  grid.innerHTML=DAYS.map((d,i)=>{
+    const items=list.filter(x=>x.d===i).sort((a,b)=>min(a.t)-min(b.t));
+    const html=items.length?items.map(x=>{
+      const r=real(i,x.t);
+      return `<div class="item"><div class="time">${esc(x.t)}${r?`<small>${r}</small>`:""}</div><div>
+        <div class="ttl">${esc(x.ttl)}</div>
+        <div class="tags">${x.svc.filter(s=>SVC[s]).map(s=>`<span class="svc" style="background:${SVC[s].c}">${SVC[s].n}</span>`).join("")}${x.k?`<span class="kind k-${x.k}">${x.k}</span>`:""}</div>
+        <div class="ep">${x.n?`<span class="new">新番 </span>`:""}${x.s?`${esc(x.s)}〜 `:""}${x.e?esc(x.e):""}</div>
+      </div></div>`}).join(""):`<div class="empty">該当する配信はありません</div>`;
+    return `<section class="col${i===today?" today":""}" ${i===st.day?"":"hidden"}><h2>${d}曜${i===today?"（今日）":""}</h2>${html}</section>`;
+  }).join("");
+}
+
+chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const s=b.dataset.s;st.svc=st.svc.includes(s)?st.svc.filter(x=>x!==s):[...st.svc,s];save();render()});
+days.addEventListener("click",e=>{const b=e.target.closest(".day");if(!b)return;st.day=+b.dataset.d;render()});
+onlyNew.addEventListener("click",()=>{st.onlyNew=!st.onlyNew;save();render()});
+render();
+}
+</script>
+</body>
+</html>

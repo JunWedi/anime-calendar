@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2027-01-06T05:00:00+09:00",
+  "season": "2027冬",
+  "range": { "from": "2027-01-06", "to": "2027-01-20" },
+  "sources": ["sample"],
+  "slots": [
+    { "tid": 1, "title": "星降る町の測量士", "day": 0, "time": "22:00", "services": ["danime", "unext"], "kind": "最速", "isNew": true, "startDate": "2027-01-05", "count": 1 },
+    { "tid": 2, "title": "放課後ロボット工作部", "day": 0, "time": "23:30", "services": ["abema"], "kind": "無料", "isNew": false, "count": 9 },
+    { "tid": 3, "title": "灰色の魔女と三毛の弟子", "day": 0, "time": "25:00", "services": ["netflix"], "kind": "独占", "isNew": true, "startDate": "2027-01-05" },
+    { "tid": 4, "title": "港町ラーメン紀行", "day": 1, "time": "18:00", "services": ["danime", "dmm", "nico"], "isNew": false, "count": 10 },
+    { "tid": 5, "title": "ダンジョン管理組合 第2期", "day": 1, "time": "24:00", "services": ["abema", "unext"], "kind": "先行", "isNew": true, "startDate": "2027-01-06" },
+    { "tid": 6, "title": "転生書記官は記録係", "day": 2, "time": "22:30", "services": ["danime", "abema", "unext"], "kind": "先行", "isNew": true, "startDate": "2027-01-06", "count": 1 },
+    { "tid": 7, "title": "月面コンビニ二十四時", "day": 2, "time": "25:30", "services": ["dmm", "prime"], "isNew": false, "count": 8 },
+    { "tid": 8, "title": "古書店の鍵屋", "day": 3, "time": "23:00", "services": ["unext"], "kind": "最速", "isNew": true, "startDate": "2027-01-08" },
+    { "tid": 9, "title": "深海図書館", "day": 4, "time": "24:30", "services": ["danime", "nico", "dmm"], "kind": "最速", "isNew": false, "count": 5 },
+    { "tid": 10, "title": "紅の剣客と語り部", "day": 5, "time": "24:00", "services": ["abema", "netflix"], "kind": "無料", "isNew": true, "startDate": "2027-01-09" },
+    { "tid": 11, "title": "千年樹の守り人", "day": 6, "time": "23:45", "services": ["danime", "abema", "unext", "nico"], "isNew": false, "count": 11 }
+  ]
+}
