@@ -7,6 +7,10 @@ import { normalize30h, weekly30h, ymdStr } from "../time.ts";
 import type { Slot } from "../types.ts";
 
 const BASE = "https://animestore.docomo.ne.jp";
+// HTML 実体参照を戻す（タイトルに &nbsp; などが入っている）
+const decode = (t: string) =>
+  t.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").trim();
+
 const WEEK: Record<string, number> = { mon: 0, tue: 1, wed: 2, thu: 3, fri: 4, sat: 5, sun: 6 };
 
 type Work = { workId: string; workInfo: { workTitle: string; workWeek?: string; workTime?: string; vodType?: string } };
@@ -42,7 +46,7 @@ export async function collectDanime(season: string): Promise<Slot[]> {
     const [, y, mo, d, h, mi] = m.map(Number);
     const n = normalize30h({ y, mo, d }, h, mi);
     slots.set(a.workid, {
-      title: a.workttl, day: n.day, time: n.time, services: ["danime"],
+      title: decode(a.workttl), day: n.day, time: n.time, services: ["danime"],
       startDate: ymdStr(n.date), source: pageUrl,
     });
   }
@@ -54,7 +58,7 @@ export async function collectDanime(season: string): Promise<Slot[]> {
     const tm = /^(\d{1,2}):(\d{2})$/.exec(w.workInfo.workTime ?? "");
     if (day === undefined || !tm) continue;
     const { day: d30, time } = weekly30h(day, Number(tm[1]), Number(tm[2]));
-    slots.set(w.workId, { title: w.workInfo.workTitle, day: d30, time, services: ["danime"], source: pageUrl });
+    slots.set(w.workId, { title: decode(w.workInfo.workTitle), day: d30, time, services: ["danime"], source: pageUrl });
   }
 
   return [...slots.values()];

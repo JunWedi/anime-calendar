@@ -6,17 +6,25 @@ import type { Kind, Schedule, Slot } from "./types.ts";
 
 // 表記ゆれを吸収した作品キー（全角半角・空白・記号の違いを無視）
 export const titleKey = (t: string) =>
-  t.normalize("NFKC").toLowerCase().replace(/[\s・･:：!！?？「」『』【】()（）\[\]〜~ー―-]/g, "");
+  t.normalize("NFKC").toLowerCase()
+    .replace(/^(tv|テレビ)?アニメ/, "")                 // 「TVアニメ『…』」のような前置き
+    .replace(/【[^】]*(版|ver\.?)】/gi, "")              // 【オンエア版】などの版表記
+    .replace(/[\s・･:：!！?？「」『』【】()（）\[\]〜~ー―-]/g, "");
 
 const KIND_RANK: Kind[] = ["独占", "先行", "最速", "無料"];
 
 // 同じ作品・同じ曜日・同じ時刻の枠をまとめる（ソースが違っても1枚のカードにする）
 export function mergeSlots(slots: Slot[]): Slot[] {
+  // 正確な時刻の枠を先に処理し、時刻が「放送時刻」の枠はあとで寄せる
+  const ordered = [...slots].sort((a, b) => Number(Boolean(a.approx)) - Number(Boolean(b.approx)));
   const map = new Map<string, Slot>();
-  for (const s of slots) {
-    const key = `${titleKey(s.title)}|${s.day}|${s.time}`;
-    const cur = map.get(key);
-    if (!cur) { map.set(key, { ...s, services: [...s.services] }); continue; }
+  for (const s of ordered) {
+    let cur = map.get(`${titleKey(s.title)}|${s.day}|${s.time}`);
+    // 放送時刻で代用した枠は、同じ作品・同じ曜日に正確な時刻の枠があればそこへまとめる
+    if (!cur && s.approx) {
+      cur = [...map.values()].find((x) => !x.approx && x.day === s.day && titleKey(x.title) === titleKey(s.title));
+    }
+    if (!cur) { map.set(`${titleKey(s.title)}|${s.day}|${s.time}`, { ...s, services: [...s.services] }); continue; }
     for (const sv of s.services) if (!cur.services.includes(sv)) cur.services.push(sv);
     if (s.kind && (!cur.kind || KIND_RANK.indexOf(s.kind) < KIND_RANK.indexOf(cur.kind))) cur.kind = s.kind;
     cur.approx = Boolean(cur.approx && s.approx); // どちらかが正確な時刻なら正確
@@ -61,9 +69,14 @@ async function main() {
     }
   };
 
-  for (const s of danimeSeasons(now.mo)) {
-    await run(`dアニメストア(${s})`, `https://animestore.docomo.ne.jp/animestore/CF/${s}`, () => collectDanime(s));
-  }
+  // dアニメは今期・来期のページを試し、どちらか取れれば成功とする（時期によって片方は未公開・形式違い）
+  await run("dアニメストア", "https://animestore.docomo.ne.jp/animestore/CF/", async () => {
+    const out: Slot[] = [];
+    for (const s of danimeSeasons(now.mo)) {
+      try { out.push(...(await collectDanime(s))); } catch (e) { console.log(`  dアニメ ${s}: ${(e as Error).message}（スキップ）`); }
+    }
+    return out;
+  });
   for (const url of config.animatetimes) {
     await run(`アニメイトタイムズ`, url, () => collectAnimatetimes(url));
   }

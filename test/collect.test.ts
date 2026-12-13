@@ -28,6 +28,8 @@ test("季節表記", () => {
 test("作品名の表記ゆれ", () => {
   assert.equal(titleKey("メラ×デス　死神と僕の異常な恋"), titleKey("メラ×デス 死神と僕の異常な恋"));
   assert.equal(titleKey("ＢａｎＧ Ｄｒｅａｍ！"), titleKey("BanG Dream!"));
+  assert.equal(titleKey("TVアニメ『スピリットサークル』"), titleKey("スピリットサークル"));
+  assert.equal(titleKey("同居している剣聖【オンエア版】"), titleKey("同居している剣聖"));
 });
 
 // アニメイトタイムズ記事をテキスト化した行（実際の構造を模したもの）
@@ -102,4 +104,14 @@ test("枠のマージ：同作品・同時刻はサービスをまとめ、正�
   assert.deepEqual(m[1].services, ["danime", "netflix"]);
   assert.equal(m[1].approx, false);
   assert.equal(m[1].kind, "先行");
+});
+
+test("放送時刻の枠は、同じ曜日の正確な枠へ寄せる", () => {
+  const m = mergeSlots([
+    { title: "メラ×デス 死神と僕の異常な恋", day: 1, time: "22:00", services: ["prime"], approx: true, source: "y" },
+    { title: "メラ×デス　死神と僕の異常な恋", day: 1, time: "22:30", services: ["danime"], source: "x" },
+  ]);
+  assert.equal(m.length, 1);
+  assert.equal(m[0].time, "22:30");
+  assert.deepEqual(m[0].services, ["danime", "prime"]);
 });
