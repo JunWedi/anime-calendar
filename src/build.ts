@@ -51,6 +51,8 @@ async function main() {
   await mkdir("dist", { recursive: true });
   await writeFile("dist/index.html", html);
   await writeFile("dist/.nojekyll", "");
+  // 検索エンジンに載せない
+  await writeFile("dist/robots.txt", "User-agent: *\nDisallow: /\n");
   console.log(`dist/index.html を出力（${path}、${data.length}件）`);
 }
 
