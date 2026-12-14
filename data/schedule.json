@@ -126,6 +126,16 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "Duel Masters LOST ～断罪の少年～",
+      "day": 1,
+      "time": "12:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-10-13",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+    },
+    {
       "title": "ブレス",
       "day": 1,
       "time": "12:00",
@@ -948,7 +958,7 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "生徒会にも穴はある！【規制解除版】",
+      "title": "生徒会にも穴はある！【TV放送版】",
       "day": 5,
       "time": "24:30",
       "services": [
