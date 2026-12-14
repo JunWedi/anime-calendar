@@ -69,13 +69,18 @@ async function main() {
     }
   };
 
-  // dアニメは今期・来期のページを試し、どちらか取れれば成功とする（時期によって片方は未公開・形式違い）
+  // dアニメは今期・来期のページを読み、作品IDで重ねる（来期ページの方が新しい情報なので上書き）。
+  // どちらか取れれば成功とする（時期によって片方は未公開）
   await run("dアニメストア", "https://animestore.docomo.ne.jp/animestore/CF/", async () => {
-    const out: Slot[] = [];
+    const byId = new Map<string, Slot>();
     for (const s of danimeSeasons(now.mo)) {
-      try { out.push(...(await collectDanime(s))); } catch (e) { console.log(`  dアニメ ${s}: ${(e as Error).message}（スキップ）`); }
+      try {
+        const got = await collectDanime(s);
+        console.log(`  dアニメ ${s}: ${got.length}件`);
+        for (const { workId, ...slot } of got) byId.set(workId, slot);
+      } catch (e) { console.log(`  dアニメ ${s}: ${(e as Error).message}（スキップ）`); }
     }
-    return out;
+    return [...byId.values()];
   });
   for (const url of config.animatetimes) {
     await run(`アニメイトタイムズ`, url, () => collectAnimatetimes(url));

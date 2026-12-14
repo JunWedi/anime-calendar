@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { normalize30h, weekly30h, seasonLabel } from "../src/time.ts";
 import { mergeSlots, titleKey } from "../src/collect.ts";
 import { parseAnimatetimes } from "../src/sources/animatetimes.ts";
+import { parseMainTxt } from "../src/sources/danime.ts";
 import type { Slot } from "../src/types.ts";
 
 test("30時制への正規化", () => {
@@ -114,4 +115,10 @@ test("放送時刻の枠は、同じ曜日の正確な枠へ寄せる", () => {
   assert.equal(m.length, 1);
   assert.equal(m[0].time, "22:30");
   assert.deepEqual(m[0].services, ["danime", "prime"]);
+});
+
+test("dアニメの初回日時：2種類の表記", () => {
+  assert.deepEqual(parseMainTxt("2027/01/04&nbsp;22:00"), { y: 2027, mo: 1, d: 4, h: 22, mi: 0 });
+  assert.deepEqual(parseMainTxt("2026年10月5日(月)24:00～"), { y: 2026, mo: 10, d: 5, h: 24, mi: 0 });
+  assert.equal(parseMainTxt("近日配信"), undefined);
 });
