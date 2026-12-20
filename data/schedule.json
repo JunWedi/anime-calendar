@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:37:00+09:00",
+  "generatedAt": "2026-12-21T07:55:00+09:00",
   "season": "2027冬",
   "slots": [
     {
@@ -1422,15 +1422,6 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "転生貴族、鑑定スキルで成り上がる 第3期",
-      "day": 6,
-      "time": "24:00",
-      "services": [
-        "danime"
-      ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
-    },
-    {
       "title": "姫騎士様のヒモ",
       "day": 6,
       "time": "24:00",
@@ -1458,6 +1449,16 @@
         "danime"
       ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "転生貴族、鑑定スキルで成り上がる 第3期",
+      "day": 6,
+      "time": "24:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-09-27",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "追放された転生重騎士はゲーム知識で無双する",
