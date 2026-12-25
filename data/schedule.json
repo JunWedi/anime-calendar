@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:49:00+09:00",
+  "generatedAt": "2026-12-26T08:36:00+09:00",
   "season": "2027冬",
   "slots": [
     {
@@ -921,15 +921,6 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "ポケットモンスター（2023）",
-      "day": 4,
-      "time": "19:30",
-      "services": [
-        "danime"
-      ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
-    },
-    {
       "title": "えぶりでいホスト Season2",
       "day": 4,
       "time": "21:00",
@@ -946,7 +937,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-02",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "デモンズ・クレスト（TV放送）",
@@ -969,15 +961,6 @@
       "approx": true,
       "startDate": "2027-01-08",
       "source": "https://www.animatetimes.com/news/details.php?id=1795754339"
-    },
-    {
-      "title": "うちの弟どもがすみません",
-      "day": 4,
-      "time": "24:00",
-      "services": [
-        "danime"
-      ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
       "title": "ホタルの嫁入り",
@@ -1004,7 +987,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-02",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "桃源暗鬼 ～日光・華厳の滝編～",
@@ -1013,7 +997,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-02",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "彼方から",
@@ -1059,15 +1044,6 @@
       "title": "【アニコミ】聖女なのに国を追い出されたので、崩壊寸前の隣国へ来ました～力を解放したので国が平和になってきましたが元の国まで加護は届きませんよ～",
       "day": 4,
       "time": "25:30",
-      "services": [
-        "danime"
-      ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
-    },
-    {
-      "title": "SEALOOK（シールック）2nd season",
-      "day": 4,
-      "time": "26:00",
       "services": [
         "danime"
       ],
