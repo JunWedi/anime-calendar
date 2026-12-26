@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:36:00+09:00",
+  "generatedAt": "2026-12-27T08:11:00+09:00",
   "season": "2027冬",
   "slots": [
     {
@@ -1168,7 +1168,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-03",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "#ゾンビさがしてます",
@@ -1186,7 +1187,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-03",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
@@ -1225,7 +1227,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-03",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "dreamland",
@@ -1234,7 +1237,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-17",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "こまどり モフモフパレード",
