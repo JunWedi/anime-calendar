@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:11:00+09:00",
+  "generatedAt": "2026-12-28T08:21:00+09:00",
   "season": "2027冬",
   "slots": [
     {
@@ -1382,7 +1382,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-04",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "テムパル～アイテムの力～",
@@ -1391,7 +1392,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-04",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "信者ゼロの女神サマと始める異世界攻略",
@@ -1428,7 +1430,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-04",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "姫騎士様のヒモ",
