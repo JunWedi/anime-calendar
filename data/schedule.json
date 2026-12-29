@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:21:00+09:00",
+  "generatedAt": "2026-12-29T11:39:00+09:00",
   "season": "2027冬",
   "slots": [
     {
@@ -9,6 +9,16 @@
       "services": [
         "danime"
       ],
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "「ザ・ファブル」 第2期",
+      "day": 0,
+      "time": "12:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-11",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
@@ -36,6 +46,17 @@
       "services": [
         "danime"
       ],
+      "startDate": "2026-10-05",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+    },
+    {
+      "title": "ハルとゲン ～70歳、はじめての子育て～",
+      "day": 0,
+      "time": "22:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-04",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
@@ -148,17 +169,6 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "新 美味しんぼ",
-      "day": 0,
-      "time": "26:00",
-      "services": [
-        "prime"
-      ],
-      "approx": true,
-      "startDate": "2027-01-04",
-      "source": "https://www.animatetimes.com/news/details.php?id=1795754339"
-    },
-    {
       "title": "傷口と包帯",
       "day": 0,
       "time": "26:30",
@@ -167,6 +177,18 @@
       ],
       "startDate": "2027-01-11",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "新 美味しんぼ",
+      "day": 0,
+      "time": "26:30",
+      "services": [
+        "danime",
+        "prime"
+      ],
+      "startDate": "2027-01-04",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter",
+      "approx": false
     },
     {
       "title": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
@@ -476,6 +498,16 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "SEKIRO: NO DEFEAT",
+      "day": 2,
+      "time": "22:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-06",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
       "title": "異世界転生騒動記",
       "day": 2,
       "time": "22:30",
@@ -526,12 +558,32 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "TVアニメ『すだちの魔王城』",
+      "day": 2,
+      "time": "24:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-06",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
       "title": "転生したら剣でしたII",
       "day": 2,
       "time": "24:00",
       "services": [
         "danime"
       ],
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "風を継ぐもの",
+      "day": 2,
+      "time": "24:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-13",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
@@ -578,6 +630,16 @@
       "services": [
         "danime"
       ],
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 第2期",
+      "day": 2,
+      "time": "24:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-13",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
@@ -667,12 +729,52 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "死して生きるSSS級ハンター",
+      "day": 2,
+      "time": "25:25",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-06",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "アニコミ「青春のやり直しは異世界で」",
+      "day": 2,
+      "time": "25:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-06",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "ヒストリエ",
+      "day": 2,
+      "time": "25:53",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-13",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
       "title": "「ブラッククローバー」2nd Season",
       "day": 3,
       "time": "12:00",
       "services": [
         "danime"
       ],
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "俺が100日で王になる",
+      "day": 3,
+      "time": "12:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-07",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
@@ -780,6 +882,18 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
+      "day": 3,
+      "time": "24:00",
+      "services": [
+        "danime",
+        "prime"
+      ],
+      "startDate": "2027-01-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter",
+      "approx": false
+    },
+    {
       "title": "傷だらけ聖女より報復をこめて Season2",
       "day": 3,
       "time": "24:15",
@@ -788,6 +902,16 @@
       ],
       "startDate": "2026-10-01",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+    },
+    {
+      "title": "カリスマ",
+      "day": 3,
+      "time": "24:26",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
       "title": "氷の城壁",
@@ -805,6 +929,16 @@
       "services": [
         "danime"
       ],
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "異世界マンチキン －HP1のままで最強最速ダンジョン攻略－",
+      "day": 3,
+      "time": "25:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-07",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
@@ -839,13 +973,14 @@
     {
       "title": "アオハル・ワンスモア",
       "day": 3,
-      "time": "26:00",
+      "time": "26:06",
       "services": [
+        "danime",
         "prime"
       ],
-      "approx": true,
       "startDate": "2027-01-07",
-      "source": "https://www.animatetimes.com/news/details.php?id=1795754339"
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter",
+      "approx": false
     },
     {
       "title": "魔法少女育成計画restart",
@@ -890,6 +1025,16 @@
       "services": [
         "danime"
       ],
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "あたしンちNEXT",
+      "day": 4,
+      "time": "18:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-01",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
@@ -963,6 +1108,17 @@
       "source": "https://www.animatetimes.com/news/details.php?id=1795754339"
     },
     {
+      "title": "気になってる人が男じゃなかった",
+      "day": 4,
+      "time": "23:45",
+      "services": [
+        "prime"
+      ],
+      "approx": true,
+      "startDate": "2027-01-08",
+      "source": "https://www.animatetimes.com/news/details.php?id=1795754339"
+    },
+    {
       "title": "ホタルの嫁入り",
       "day": 4,
       "time": "24:00",
@@ -1017,6 +1173,16 @@
         "danime"
       ],
       "startDate": "2027-01-08",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "アニメ「ゾンビのあふれた世界で俺だけが襲われない」【健全版】",
+      "day": 4,
+      "time": "25:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-01",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
@@ -1162,6 +1328,16 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "『ワンパンマン』第３期第2クール",
+      "day": 5,
+      "time": "23:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-09",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
       "title": "バーテックスフォース",
       "day": 5,
       "time": "23:30",
@@ -1211,6 +1387,16 @@
       "approx": false
     },
     {
+      "title": "ペンと手錠と事実婚",
+      "day": 5,
+      "time": "25:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-09",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
       "title": "アルカナディア",
       "day": 5,
       "time": "26:00",
@@ -1257,6 +1443,16 @@
       "services": [
         "danime"
       ],
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "ペロペロ★スパ～クルズ",
+      "day": 6,
+      "time": "7:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-10",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
@@ -1312,6 +1508,16 @@
       "services": [
         "danime"
       ],
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "モモモ！ニニモ",
+      "day": 6,
+      "time": "10:05",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-10",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
@@ -1376,6 +1582,26 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
+      "day": 6,
+      "time": "23:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-10",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "赤ずきん、旅の途中で死体と出会う。",
+      "day": 6,
+      "time": "23:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-03",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
       "title": "魔法の姉妹ルルットリリィ",
       "day": 6,
       "time": "23:00",
@@ -1408,6 +1634,16 @@
       "title": "真の聖女である私は追放されました。だからこの国はもう終わりです",
       "day": 6,
       "time": "23:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-10",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "あかね噺",
+      "day": 6,
+      "time": "24:00",
       "services": [
         "danime"
       ],
@@ -1460,6 +1696,16 @@
       "services": [
         "danime"
       ],
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "気になってる人が男じゃなかった",
+      "day": 6,
+      "time": "24:15",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2027-01-10",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
