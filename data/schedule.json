@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:39:00+09:00",
+  "generatedAt": "2026-12-30T09:58:00+09:00",
   "season": "2027冬",
   "slots": [
     {
@@ -276,7 +276,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-06",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "茉莉花官吏伝",
@@ -319,11 +320,12 @@
     {
       "title": "超巡！超条先輩",
       "day": 1,
-      "time": "23:30",
+      "time": "23:45",
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-06",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "パンの赤ちゃん",
@@ -360,7 +362,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-13",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
@@ -369,7 +372,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-06",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
