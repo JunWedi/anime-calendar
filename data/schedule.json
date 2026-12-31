@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:58:00+09:00",
+  "generatedAt": "2026-12-31T09:42:00+09:00",
   "season": "2027冬",
   "slots": [
     {
@@ -429,7 +429,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-14",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "ネコのクラちゃん ～ クラレ王国 大陸のLutte Amor ～",
@@ -490,7 +491,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "探偵はもう、死んでいる。Season2",
@@ -550,7 +552,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "紫禁・御猫房～紫禁城猫警備室～",
@@ -625,7 +628,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
@@ -634,7 +638,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-09-30",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 第2期",
@@ -663,7 +668,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪【オンエア版】",
@@ -692,7 +698,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "俺が100日で王になる",
@@ -712,7 +719,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "『ダークサモナーとデキている』ミニアニメ劇場",
@@ -721,7 +729,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "ダークサモナーとデキている【オンエア版】",
@@ -730,7 +739,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-10-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "死して生きるSSS級ハンター",
