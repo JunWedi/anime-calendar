@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:42:00+09:00",
+  "generatedAt": "2027-01-01T10:00:00+09:00",
   "season": "2027冬",
   "slots": [
     {
@@ -22,6 +22,16 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "クジマ歌えば家ほろろ",
+      "day": 0,
+      "time": "12:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-13",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
       "title": "パンどろぼう",
       "day": 0,
       "time": "12:00",
@@ -31,6 +41,16 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "魔入りました！入間くん　第４シリーズ",
+      "day": 0,
+      "time": "18:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-06",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
       "title": "ホテル・インヒューマンズ　アフレコアフタートーク",
       "day": 0,
       "time": "20:00",
@@ -38,16 +58,6 @@
         "danime"
       ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
-    },
-    {
-      "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
-      "day": 0,
-      "time": "22:00",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-05",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "ハルとゲン ～70歳、はじめての子育て～",
@@ -110,6 +120,16 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "とんがり帽子のアトリエ",
+      "day": 0,
+      "time": "23:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-06",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
       "title": "PSYREN -サイレン-",
       "day": 0,
       "time": "23:30",
@@ -139,6 +159,16 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "ポンコツ風紀委員とスカート丈が不適切なＪＫの話",
+      "day": 0,
+      "time": "24:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-06",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
       "title": "描くなるうえは",
       "day": 0,
       "time": "24:00",
@@ -149,6 +179,16 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "LIAR GAME",
+      "day": 0,
+      "time": "24:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-06",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
       "title": "SAKAMOTO DAYS 第2期",
       "day": 0,
       "time": "24:30",
@@ -157,6 +197,16 @@
       ],
       "startDate": "2027-01-18",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "異世界でチート能力を手にした俺は、現実世界をも無双する〜レベルアップは人生を変えた〜TVSP",
+      "day": 0,
+      "time": "25:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-03-30",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "ジャイアントお嬢様",
@@ -210,14 +260,14 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "Duel Masters LOST ～断罪の少年～",
+      "title": "NEEDY GIRL OVERDOSE",
       "day": 1,
       "time": "12:00",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-13",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "ブレス",
@@ -228,6 +278,16 @@
       ],
       "startDate": "2027-01-12",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "上伊那ぼたん、酔へる姿は百合の花",
+      "day": 1,
+      "time": "12:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-14",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "電撃デイジー",
@@ -246,7 +306,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
@@ -256,6 +317,16 @@
         "danime"
       ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "百鬼夜行抄",
+      "day": 1,
+      "time": "22:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "メラ×デス　死神と僕の異常な恋",
@@ -270,14 +341,14 @@
       "approx": false
     },
     {
-      "title": "塩対応の佐藤さんが俺にだけ甘い",
+      "title": "悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。Season2",
       "day": 1,
       "time": "22:30",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-06",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "茉莉花官吏伝",
@@ -288,6 +359,16 @@
       ],
       "startDate": "2027-01-05",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "『マリッジトキシン』",
+      "day": 1,
+      "time": "23:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "『マリッジトキシン』第2期",
@@ -318,14 +399,24 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "超巡！超条先輩",
+      "title": "愛してるゲームを終わらせたい",
       "day": 1,
-      "time": "23:45",
+      "time": "23:30",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-06",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-14",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "クラスで2番目に可愛い女の子と友だちになった",
+      "day": 1,
+      "time": "24:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "パンの赤ちゃん",
@@ -335,6 +426,26 @@
         "danime"
       ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "メイドさんは食べるだけ",
+      "day": 1,
+      "time": "24:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-03-31",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "最強の職業は勇者でも賢者でもなく鑑定士（仮）らしいですよ？",
+      "day": 1,
+      "time": "24:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-03-31",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "名探偵プリキュア！",
@@ -356,26 +467,6 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "千歳くんはラムネ瓶のなか",
-      "day": 1,
-      "time": "24:30",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-13",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
-    },
-    {
-      "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
-      "day": 1,
-      "time": "24:30",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-06",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
-    },
-    {
       "title": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
       "day": 1,
       "time": "25:00",
@@ -394,6 +485,16 @@
       ],
       "startDate": "2027-01-05",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "TVアニメ『女神「異世界転生何になりたいですか」俺「勇者の肋骨で」』",
+      "day": 1,
+      "time": "26:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-07",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "TVアニメ「ちびゴジラの逆襲」",
@@ -423,16 +524,6 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "DARK MACHINE",
-      "day": 2,
-      "time": "12:00",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-14",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
-    },
-    {
       "title": "ネコのクラちゃん ～ クラレ王国 大陸のLutte Amor ～",
       "day": 2,
       "time": "12:00",
@@ -440,6 +531,26 @@
         "danime"
       ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "よわよわ先生 オンエアver.",
+      "day": 2,
+      "time": "12:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-15",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "よわよわ先生 よわよわver.",
+      "day": 2,
+      "time": "12:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-15",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "ディズニー ツイステッドワンダーランド ザ アニメーション ～エピソード オブ サバナクロー～",
@@ -452,6 +563,16 @@
       "kind": "最速",
       "startDate": "2026-12-23",
       "source": "https://www.animatetimes.com/news/details.php?id=1795754339"
+    },
+    {
+      "title": "シンデレラ・シェフ ～萌妻食神～ シーズン3",
+      "day": 2,
+      "time": "18:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-03-18",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "ラーメン赤猫 其の二",
@@ -473,6 +594,26 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "不死身な僕の日常　シーズン3",
+      "day": 2,
+      "time": "18:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-08",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "大賢者リドルの時間逆行",
+      "day": 2,
+      "time": "21:55",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-01",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
       "title": "アニメ「わんぱく！刀剣乱舞」",
       "day": 2,
       "time": "22:00",
@@ -485,14 +626,34 @@
       "approx": false
     },
     {
-      "title": "世界最強の魔女、始めました",
+      "title": "ようこそ実力至上主義の教室へ 4th Season 2年生編1学期",
       "day": 2,
       "time": "22:00",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-07",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-01",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "自称悪役令嬢な婚約者の観察記録。",
+      "day": 2,
+      "time": "22:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-08",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "自動販売機に生まれ変わった俺は迷宮を彷徨う 3rd season",
+      "day": 2,
+      "time": "22:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-01",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "探偵はもう、死んでいる。Season2",
@@ -502,6 +663,16 @@
         "danime"
       ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "Re:ゼロから始める異世界生活　4th season",
+      "day": 2,
+      "time": "22:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-08",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "SEKIRO: NO DEFEAT",
@@ -522,6 +693,16 @@
       ],
       "startDate": "2027-01-06",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "アニメ『ドロヘドロ Season2』",
+      "day": 2,
+      "time": "23:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-01",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "結界師の一輪華",
@@ -546,16 +727,6 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "TANK CHAIR-戦車椅子-",
-      "day": 2,
-      "time": "23:30",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-07",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
-    },
-    {
       "title": "紫禁・御猫房～紫禁城猫警備室～",
       "day": 2,
       "time": "23:30",
@@ -573,6 +744,16 @@
       ],
       "startDate": "2027-01-06",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "おねがい！ポコタ村長",
+      "day": 2,
+      "time": "24:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-01",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "転生したら剣でしたII",
@@ -622,24 +803,44 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "獣王武神ダンデヴァイン",
+      "title": "オタクに優しいギャルはいない!?",
       "day": 2,
-      "time": "24:30",
+      "time": "24:21",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-07",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-08",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
-      "title": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
+      "title": "ガンバレ！中村くん！！",
       "day": 2,
       "time": "24:30",
       "services": [
         "danime"
       ],
-      "startDate": "2026-09-30",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-01",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "神の雫",
+      "day": 2,
+      "time": "24:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-15",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "逃がした魚は大きかったが釣りあげた魚が大きすぎた件",
+      "day": 2,
+      "time": "24:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-01",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 第2期",
@@ -652,34 +853,34 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす【オンエア版】",
+      "title": "キャンディーカリエス",
       "day": 2,
       "time": "25:00",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-07",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-15",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
-      "title": "『彼女の友達』ミニアニメ劇場",
+      "title": "茉莉花ちゃんの好感度はぶっ壊れている【オンエア版】",
+      "day": 2,
+      "time": "25:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-08",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "大きい女の子は好きですか？【オンエア版】",
       "day": 2,
       "time": "25:05",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-07",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
-    },
-    {
-      "title": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪【オンエア版】",
-      "day": 2,
-      "time": "25:05",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-07",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-08",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "同居している剣聖の女師匠が可愛すぎて毎日幸せです【オンエア版】",
@@ -692,14 +893,14 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "彼女の友達【オンエア版】",
+      "title": "インゴクダンチ【オンエア版】",
       "day": 2,
-      "time": "25:05",
+      "time": "25:10",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-07",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-08",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "俺が100日で王になる",
@@ -711,36 +912,6 @@
       "approx": true,
       "startDate": "2027-01-06",
       "source": "https://www.animatetimes.com/news/details.php?id=1795754339"
-    },
-    {
-      "title": "帰還者の魔法は特別です 第2期",
-      "day": 2,
-      "time": "25:15",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-07",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
-    },
-    {
-      "title": "『ダークサモナーとデキている』ミニアニメ劇場",
-      "day": 2,
-      "time": "25:20",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-07",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
-    },
-    {
-      "title": "ダークサモナーとデキている【オンエア版】",
-      "day": 2,
-      "time": "25:20",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-07",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "死して生きるSSS級ハンター",
@@ -782,6 +953,26 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "おしりたんてい(第10期)",
+      "day": 3,
+      "time": "12:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-09",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "ワンピース エルバフ編",
+      "day": 3,
+      "time": "12:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-09",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
       "title": "俺が100日で王になる",
       "day": 3,
       "time": "12:00",
@@ -801,13 +992,14 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "百妖譜　第３期京師篇",
+      "title": "最強の王様、二度目の人生は何をする？",
       "day": 3,
       "time": "12:00",
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-02",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "魔入りました！入間くん if Episode of 魔フィア",
@@ -817,24 +1009,6 @@
         "danime"
       ],
       "startDate": "2027-01-07",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
-    },
-    {
-      "title": "アオアシ Season2",
-      "day": 3,
-      "time": "19:30",
-      "services": [
-        "danime"
-      ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
-    },
-    {
-      "title": "シルバニアファミリー フレアのカラフル・エブリデイ",
-      "day": 3,
-      "time": "19:35",
-      "services": [
-        "danime"
-      ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
@@ -848,16 +1022,6 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "FX戦士くるみちゃん",
-      "day": 3,
-      "time": "22:00",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-01",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
-    },
-    {
       "title": "一式さんは恋を知りたい。",
       "day": 3,
       "time": "22:00",
@@ -868,13 +1032,34 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
+      "title": "Dr.STONE SCIENCE FUTURE（第4期）",
+      "day": 3,
+      "time": "22:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-02",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "姫騎士は蛮族の嫁",
+      "day": 3,
+      "time": "22:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-09",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "MAO",
       "day": 3,
       "time": "24:00",
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-09",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "マゼンチュ",
@@ -908,16 +1093,6 @@
       "approx": false
     },
     {
-      "title": "傷だらけ聖女より報復をこめて Season2",
-      "day": 3,
-      "time": "24:15",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-01",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
-    },
-    {
       "title": "カリスマ",
       "day": 3,
       "time": "24:26",
@@ -934,16 +1109,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
-    },
-    {
-      "title": "てつりょー！meet with 鉄道むすめ",
-      "day": 3,
-      "time": "25:00",
-      "services": [
-        "danime"
-      ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-09",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "異世界マンチキン －HP1のままで最強最速ダンジョン攻略－",
@@ -966,23 +1133,44 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "無脳魔女 ブレインレス・ウィッチ",
+      "title": "霧尾ファンクラブ",
+      "day": 3,
+      "time": "25:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-02",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "魔物喰らいの冒険者～俺だけ魔物を喰らって強くなる～",
+      "day": 3,
+      "time": "25:15",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-02",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "リィンカーネーションの花弁",
       "day": 3,
       "time": "25:30",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-15",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-02",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
-      "title": "冰剣の魔術師が世界を統べるⅡ",
+      "title": "灰原くんの強くて青春ニューゲーム",
       "day": 3,
-      "time": "25:58",
+      "time": "26:00",
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-02",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "アオハル・ワンスモア",
@@ -997,13 +1185,34 @@
       "approx": false
     },
     {
-      "title": "魔法少女育成計画restart",
+      "title": "淡島百景",
+      "day": 3,
+      "time": "26:15",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-09",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "こめかみっ！Girls",
       "day": 3,
       "time": "26:30",
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-02",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "また殺されてしまったのですね、探偵様",
+      "day": 3,
+      "time": "26:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-02",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "ヤンキーハムスター！",
@@ -1039,7 +1248,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-17",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "あたしンちNEXT",
@@ -1058,7 +1268,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-10",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "不死身な僕の日常　シーズン5",
@@ -1090,14 +1301,14 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "蒼き伝承 - Welsh & Shedar",
+      "title": "お隣の天使様にいつの間にか駄目人間にされていた件2",
       "day": 4,
-      "time": "22:00",
+      "time": "22:30",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-02",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-03",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "デモンズ・クレスト（TV放送）",
@@ -1133,6 +1344,16 @@
       "source": "https://www.animatetimes.com/news/details.php?id=1795754339"
     },
     {
+      "title": "スノウボールアース",
+      "day": 4,
+      "time": "24:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-03",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
       "title": "ホタルの嫁入り",
       "day": 4,
       "time": "24:00",
@@ -1149,26 +1370,6 @@
         "danime"
       ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
-    },
-    {
-      "title": "薬屋のひとりごと",
-      "day": 4,
-      "time": "24:00",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-02",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
-    },
-    {
-      "title": "桃源暗鬼 ～日光・華厳の滝編～",
-      "day": 4,
-      "time": "24:30",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-02",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
     },
     {
       "title": "彼方から",
@@ -1236,7 +1437,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-18",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "カードファイト!! ヴァンガード ベールリフト",
@@ -1264,16 +1466,18 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-04",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "ねずみくんのチョッキ",
       "day": 5,
-      "time": "12:00",
+      "time": "10:00",
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-18",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "パウ・パトロール",
@@ -1301,6 +1505,16 @@
         "danime"
       ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "本好きの下剋上 領主の養女",
+      "day": 5,
+      "time": "18:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-04",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "真･侍伝 YAIBA 第2期",
@@ -1342,6 +1556,26 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "よわよわ先生 超よわよわver.",
+      "day": 5,
+      "time": "23:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-11",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "転生したらスライムだった件 第4期",
+      "day": 5,
+      "time": "23:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-04",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
       "title": "『ワンパンマン』第３期第2クール",
       "day": 5,
       "time": "23:30",
@@ -1352,14 +1586,14 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "バーテックスフォース",
+      "title": "キルアオ",
       "day": 5,
       "time": "23:30",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-03",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-11",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "#ゾンビさがしてます",
@@ -1371,14 +1605,14 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "マジカル★エクスプローラー",
+      "title": "ただいま、おじゃまされます！",
       "day": 5,
       "time": "24:00",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-03",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-11",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
@@ -1391,7 +1625,27 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "生徒会にも穴はある！【TV放送版】",
+      "title": "黄泉のツガイ",
+      "day": 5,
+      "time": "24:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-04",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "春夏秋冬代行者 春の舞",
+      "day": 5,
+      "time": "24:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-03-28",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "生徒会にも穴はある！【規制解除版】",
       "day": 5,
       "time": "24:30",
       "services": [
@@ -1399,6 +1653,16 @@
       ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter",
       "approx": false
+    },
+    {
+      "title": "カナン様はあくまでチョロい",
+      "day": 5,
+      "time": "25:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-04",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "ペンと手錠と事実婚",
@@ -1421,24 +1685,34 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "貸した魔力は【リボ払い】で強制徴収",
+      "title": "一畳間まんきつ暮らし！",
       "day": 5,
       "time": "26:00",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-03",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-11",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
-      "title": "dreamland",
+      "title": "神の庭付き楠木邸",
       "day": 5,
-      "time": "27:00",
+      "time": "26:00",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-17",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-04",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "彼女、お借りします Season5",
+      "day": 5,
+      "time": "26:53",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-11",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "こまどり モフモフパレード",
@@ -1458,6 +1732,16 @@
         "danime"
       ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+    },
+    {
+      "title": "テレビアニメ「クマーバ」シーズン3",
+      "day": 6,
+      "time": "7:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-12",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "ペロペロ★スパ～クルズ",
@@ -1485,7 +1769,8 @@
       "services": [
         "danime"
       ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-12",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "コウペンちゃん",
@@ -1564,6 +1849,16 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
+      "title": "杖と剣のウィストリア Season2",
+      "day": 6,
+      "time": "17:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-05",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
       "title": "TVアニメ『スピリットサークル』",
       "day": 6,
       "time": "18:00",
@@ -1622,18 +1917,8 @@
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-04",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
-    },
-    {
-      "title": "テムパル～アイテムの力～",
-      "day": 6,
-      "time": "23:30",
-      "services": [
-        "danime"
-      ],
-      "startDate": "2026-10-04",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-05",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "信者ゼロの女神サマと始める異世界攻略",
@@ -1661,8 +1946,8 @@
       "services": [
         "danime"
       ],
-      "startDate": "2027-01-10",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
+      "startDate": "2026-04-05",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "デザート キャッチ！ティニピン",
@@ -1674,14 +1959,24 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+      "title": "レプリカだって、恋をする。",
       "day": 6,
       "time": "24:00",
       "services": [
         "danime"
       ],
-      "startDate": "2026-10-04",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-12",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "黒猫と魔女の教室",
+      "day": 6,
+      "time": "24:00",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-12",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "姫騎士様のヒモ",
@@ -1723,14 +2018,34 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "転生貴族、鑑定スキルで成り上がる 第3期",
+      "title": "ゴーストコンサート : missing Songs",
       "day": 6,
       "time": "24:30",
       "services": [
         "danime"
       ],
-      "startDate": "2026-09-27",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/fall"
+      "startDate": "2026-04-05",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "ニワトリ・ファイター",
+      "day": 6,
+      "time": "24:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-05",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
+    },
+    {
+      "title": "左ききのエレン",
+      "day": 6,
+      "time": "24:30",
+      "services": [
+        "danime"
+      ],
+      "startDate": "2026-04-12",
+      "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
     },
     {
       "title": "追放された転生重騎士はゲーム知識で無双する",
