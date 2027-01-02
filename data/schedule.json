@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:00:00+09:00",
+  "generatedAt": "2027-01-02T09:57:00+09:00",
   "season": "2027冬",
   "slots": [
     {
@@ -1282,15 +1282,6 @@
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
-      "title": "BEYBLADE X",
-      "day": 4,
-      "time": "19:00",
-      "services": [
-        "danime"
-      ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
-    },
-    {
       "title": "えぶりでいホスト Season2",
       "day": 4,
       "time": "21:00",
@@ -1352,15 +1343,6 @@
       ],
       "startDate": "2026-04-03",
       "source": "https://animestore.docomo.ne.jp/animestore/CF/spring"
-    },
-    {
-      "title": "ホタルの嫁入り",
-      "day": 4,
-      "time": "24:00",
-      "services": [
-        "danime"
-      ],
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
       "title": "ゆうさんち！from 遊ハち",
@@ -1448,15 +1430,6 @@
         "danime"
       ],
       "startDate": "2027-01-09",
-      "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
-    },
-    {
-      "title": "ごーすと・みーつ・ぎゃる！",
-      "day": 5,
-      "time": "9:00",
-      "services": [
-        "danime"
-      ],
       "source": "https://animestore.docomo.ne.jp/animestore/CF/winter"
     },
     {
